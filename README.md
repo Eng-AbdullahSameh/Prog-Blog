@@ -7,11 +7,11 @@
     <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
   </a>
   
-  <a href="https://github.com/AbdullahSameh10/Prog-Blog/issues">
+  <a href="https://github.com/Eng-AbdullahSameh/Prog-Blog/issues">
     <img src="https://img.shields.io/badge/Report_Bug-CC0000?style=for-the-badge&logo=git&logoColor=white" alt="Report Bug" />
   </a>
   
-  <a href="https://github.com/AbdullahSameh10/Prog-Blog/issues">
+  <a href="https://github.com/Eng-AbdullahSameh/Prog-Blog/issues">
     <img src="https://img.shields.io/badge/Request_Feature-00AA00?style=for-the-badge&logo=git&logoColor=white" alt="Request Feature" />
   </a>
 </div>
@@ -66,7 +66,7 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/AbdullahSameh10/Prog-Blog.git
+   git clone https://github.com/Eng-AbdullahSameh/Prog-Blog.git
 
 2. **Navigate to the project directory**
    ```bash
@@ -162,9 +162,9 @@ Contributions are what make the open-source community such an amazing place to l
 
 **Abdullah Sameh**
 
-GitHub: [@AbdullahSameh10](https://github.com/AbdullahSameh10)
+GitHub: [@Eng-AbdullahSameh](https://github.com/Eng-AbdullahSameh)
 
-Project Link: [https://github.com/AbdullahSameh10/Prog-Blog](https://github.com/AbdullahSameh10/Prog-Blog)
+Project Link: [https://github.com/Eng-AbdullahSameh/Prog-Blog](https://github.com/Eng-AbdullahSameh/Prog-Blog)
 
 Live Demo: [https://prog-blog.vercel.app](https://prog-blog.vercel.app)
 
